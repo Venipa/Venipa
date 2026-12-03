@@ -15,6 +15,7 @@ I'm all about creating fun and functional applications, and I'm always looking t
 [![Borderless](./profile/pin-Borderless.svg)](https://venipa.github.io/Borderless/)
 [![Biyori](./profile/pin-Biyori.svg)](https://github.com/Venipa/Biyori)
 [![ytmdesktop2](./profile/pin-ytmdesktop2.svg)](https://github.com/Venipa/ytmdesktop2)
+[![ytdlpd](./profile/pin-ytdlpd.svg)](https://github.com/Venipa/ytdlpd)
 
 ---
 
