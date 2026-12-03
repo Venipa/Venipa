@@ -54,6 +54,13 @@ jobs:
           options: 'username=${{ github.repository_owner }}&repo=Borderless&theme=catppuccin_mocha&border_color=2a2a3e'
           path: profile/pin-Borderless.svg
           token: ${{ secrets.STATS_TOKEN }}
+      - name: Generate Borderless pin card
+        uses: soulteary/github-readme-stats-action@v1.0.0
+        with:
+          card: pin
+          options: 'username=${{ github.repository_owner }}&repo=ytdlpd&theme=catppuccin_mocha&border_color=2a2a3e'
+          path: profile/pin-ytdlpd.svg
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Reject error cards
         run: |
