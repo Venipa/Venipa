@@ -127,7 +127,7 @@
           y="15"
           data-testid="description-text"
         >
-          <tspan>Desktop anime tracker for AniList lists, local library</tspan><tspan dy="1.5em" x="25">scanning, playback matching, torrent RSS, Discord</tspan><tspan dy="1.5em" x="25">presence, and a local now-playing HTTP endpoint.</tspan>
+          <tspan>Desktop anime tracker for anilist, kitsu and MAL, local</tspan><tspan dy="1.5em" x="25">library scanning, playback matching, torrent RSS,</tspan><tspan dy="1.5em" x="25">Discord presence, modern gui, and a local now-playing</tspan>
         </text>
       </g>
       <g data-testid="metadata" style="display: block">
